@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>macOS File Cleaner</title>
+    <!-- Content-Security-Policy for Electron security -->
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline';" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'pastel-bg': '#f7f9fc',
+              'pastel-panel': '#ffffff',
+              'pastel-border': '#e6e8eb',
+              'pastel-text-primary': '#34495e',
+              'pastel-text-secondary': '#7f8c8d',
+              'pastel-blue': '#85c1e9',
+              'pastel-green': '#7dcea0',
+              'pastel-red': '#f1948a',
+            },
+          },
+        },
+      }
+    </script>
+    <!-- JSZip and FileSaver are still needed for the "Copy to Local" feature -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.25.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-pastel-bg text-pastel-text-primary">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

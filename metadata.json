@@ -1,0 +1,5 @@
+{
+  "name": "macOS File Cleaner",
+  "description": "A web-based utility with a macOS aesthetic to find, manage, and clean large or old files from user-selected directories. Features simulated local operations and mocked cloud integration.",
+  "requestFramePermissions": []
+}

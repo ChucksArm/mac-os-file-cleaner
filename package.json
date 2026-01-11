@@ -1,0 +1,18 @@
+{
+  "name": "macos-file-cleaner",
+  "version": "0.1.0-beta",
+  "description": "A native macOS app to find and manage large and old files.",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "echo 'Build script not implemented yet. Use a builder like electron-builder.'"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "framer-motion": "^12.25.0"
+  },
+  "devDependencies": {
+    "electron": "^31.2.1"
+  }
+}
